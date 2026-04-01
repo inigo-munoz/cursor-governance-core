@@ -1,0 +1,47 @@
+# Governance — Stack Registry
+# Fuente de verdad de todos los stacks disponibles
+# El CLI lee este archivo para el selector de install y para resolver repos
+# Añadir un stack nuevo = añadir entrada aquí + crear el repo en Bitbucket
+
+stacks:
+  prestashop8:
+    label: "PrestaShop 8.x"
+    legacy: false
+    recommended: true
+    eol: null
+    repo:
+      ssh: git@github.com:inigo-munoz/cursor-governance-prestashop8.git
+      https: https://github.com/inigo-munoz/cursor-governance-prestashop8.git
+    dir: prestashop8
+
+  prestashop7:
+    label: "PrestaShop 7.x"
+    legacy: true
+    recommended: false
+    eol: "2025-12-31"
+    repo:
+      ssh: git@github.com:inigo-munoz/cursor-governance-prestashop7.git
+      https: https://github.com/inigo-munoz/cursor-governance-prestashop7.git
+    dir: prestashop7
+
+  magento24:
+    label: "Magento 2.4"
+    legacy: false
+    recommended: true
+    eol: null
+    repo:
+      ssh: git@github.com:inigo-munoz/cursor-governance-magento248.git
+      https: https://github.com/inigo-munoz/cursor-governance-magento248.git
+    dir: magento24
+    
+  nodejs22:
+    label: "Node.js 22.x LTS"
+    legacy: false
+    recommended: true
+    eol: null
+    repo:
+      ssh: git@github.com:inigo-munoz/cursor-governance-nodejs.git
+      https: https://github.com/inigo-munoz/cursor-governance-nodejs.git
+    dir: node
+  
+    
