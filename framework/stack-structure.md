@@ -147,7 +147,7 @@ Este documento define el **contrato estructural** que debe cumplir todo reposito
 ### `scripts/` *(opcional)*
 
 **Nota:** Los scripts `setup-governance.sh` y `update-governance.sh` han sido reemplazados
-por el CLI `iagt-governance` (ver `cursor-governance-cli`). Esta carpeta es opcional.
+por el CLI `cursor-governance` (ver `cursor-governance-cli`). Esta carpeta es opcional.
 
 Si el stack mantiene scripts legacy o scripts auxiliares específicos (ej: `learn-from-pr.sh`
 para el learning loop), pueden residir aquí.

@@ -18,7 +18,7 @@ Con contexto correcto → resultados alineados con la arquitectura.
 La governance **no vive en el proyecto**. Vive en el catálogo local de cada máquina:
 
 ```
-~/.iagt/governance/
+~/.cursor-governance/
 └── <stack>/
     ├── rules/
     ├── security/
@@ -147,8 +147,8 @@ Con gobernanza correctamente configurada, Cursor debe:
 | Skills no se activan | `description:` demasiado genérica o sin triggers | Revisar campo description del SKILL.md |
 | Subagents no delegan | `description:` vaga | Revisar description del agente con triggers explícitos |
 | Commands no funcionan | `.cursor/commands/` vacío | `cursor-governance apply` |
-| Catálogo desactualizado | Versión antigua en `~/.iagt/` | `iagt-governance install` |
-| Respuestas inconsistentes | Pin de versión no definido | `iagt-governance init` + `.iagt-governance.yml` |
+| Catálogo desactualizado | Versión antigua en `~/.cursor-governance/` | `cursor-governance install` |
+| Respuestas inconsistentes | Pin de versión no definido | `cursor-governance init` + `.cursor-governance.yml` |
 
 ---
 
@@ -168,7 +168,7 @@ ls .cursor/agents/
 # Debe mostrar archivos .md con frontmatter YAML
 
 # 4. Diagnóstico completo
-iagt-governance doctor
+cursor-governance doctor
 ```
 
 ---

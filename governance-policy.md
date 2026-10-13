@@ -176,21 +176,21 @@ Crear archivo `CODEOWNERS` en la raíz:
 # CODEOWNERS - Propietarios por área
 
 # Todo el repositorio requiere review de maintainers
-* @iagt/governance-maintainers
+* @acme/governance-maintainers
 
 # Seguridad requiere review adicional
-/security/ @iagt/security-team
-**/security*.md @iagt/security-team
+/security/ @acme/security-team
+**/security*.md @acme/security-team
 
 # Core requiere review de arquitectura
-/core/ @iagt/architecture-team
+/core/ @acme/architecture-team
 
 # Rules principales requieren Owner
-**/prestashop-main-rule.md @iagt/governance-owners
-**/principles/core-principles.md @iagt/governance-owners
+**/prestashop-main-rule.md @acme/governance-owners
+**/principles/core-principles.md @acme/governance-owners
 
 # Scripts de infraestructura
-/scripts/ @iagt/devops-team
+/scripts/ @acme/devops-team
 ```
 
 ---
